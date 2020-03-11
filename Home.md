@@ -18,7 +18,7 @@ _Utilizando [cypress](https://www.cypress.io/) en modo Headless, obtenemos el vi
 
 ### Despliegue 💻
 
-_Se despliega la aplicación en una instancia EC2 de AWS la cual se puede encontrar [aquí🎯]()_
+_Se despliega la aplicación en una instancia EC2 de AWS la cual se puede encontrar [aquí🎯](http://ec2-54-184-243-118.us-west-2.compute.amazonaws.com:8080)_
 
 
 ## Creado por ✒️
