@@ -14,7 +14,7 @@ _Podemos ver la aplicación antes y después de generar un reporte, estas imáge
 ### Video 🎥
 
 _Utilizando [cypress](https://www.cypress.io/) en modo Headless, obtenemos el video de la prueba a la aplicación_
-![Imagen Final](images/video.mp4)
+![Imagen Final](images/video.gif)
 
 ### Despliegue 💻
 
